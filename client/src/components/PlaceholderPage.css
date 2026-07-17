@@ -1,0 +1,11 @@
+.placeholder-icon {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  border-radius: 18px;
+  background: var(--color-bg-tint);
+  font-size: 1.6rem;
+}

@@ -1,0 +1,36 @@
+.page-header {
+  position: relative;
+  background: var(--gradient-hero);
+  color: var(--color-text-inverse);
+  padding: 76px 0;
+  text-align: center;
+  overflow: hidden;
+}
+
+.page-header-blob {
+  position: absolute;
+  width: 360px;
+  height: 360px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  opacity: 0.2;
+  filter: blur(70px);
+  top: -160px;
+  right: -80px;
+  pointer-events: none;
+}
+
+.page-header-inner {
+  position: relative;
+  max-width: 640px;
+}
+
+.page-header h1 {
+  font-size: clamp(2rem, 3.6vw, 2.8rem);
+}
+
+.page-header p {
+  color: rgba(245, 247, 251, 0.75);
+  font-size: 1.05rem;
+  margin: 0;
+}
